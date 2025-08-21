@@ -55,19 +55,19 @@ const CardListProvider = ({ children }) => {
 const DEFAULT_CARD_LIST = [
   {
     id: "1",
-    title: "i love you pranab",
-    body: "hello, i am Anjana",
-    reactions: 2,
+    title: "I am learning React",
+    body: "Hello, i am Anjana Karmakar",
+    reactions: 100,
     userid: "user1",
-    tags: ["love", "boyfriend", "jigri"],
+    tags: ["React", "Frontend", "learn"],
   },
   {
     id: "2",
-    title: "i love you pranab",
-    body: "hello, i am Anjana",
-    reactions: 2,
+    title: "I love to create websites ",
+    body: "Hi, This side Anjana",
+    reactions: 200,
     userid: "user1",
-    tags: ["love", "boyfriend", "jigri"],
+    tags: ["Website", "Learn", "React"],
   },
 ];
 export default CardListProvider;
